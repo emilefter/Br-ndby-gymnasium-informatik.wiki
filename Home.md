@@ -5,7 +5,9 @@ velkommen til min wiki her vil jeg forklare om mit spil og hvordan jeg lavede de
 1. selve spillet og opgave beskrivelsen 
 
 <img width="763" height="819" alt="image" src="https://github.com/user-attachments/assets/ae3a3062-abef-4be4-be98-a0ccb16b72e0" />
-her har vi selve opgave beskrivelsen, hvor vi skulle lave et reklame spil, som skulle omhandle et af FN 12 verdensmål. jeg fik verdensmålet nummer 3, hvor mit spil skulle handle om sundhed og trivsel.
+
+her har vi selve opgave beskrivelsen, hvor vi skulle lave et reklame spil, som skulle omhandle et af FN 12 verdensmål. 
+jeg fik verdensmålet nummer 3, hvor mit spil skulle handle om sundhed og trivsel.
 
 
 her ser vi selve spillet og nogen screenshot fra det
